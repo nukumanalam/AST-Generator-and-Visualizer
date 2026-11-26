@@ -1,0 +1,15 @@
+digraph AST {
+  node [shape=box, style="rounded,filled", fillcolor="#e8f0ff"];
+  edge [color="#64748b"];
+  n0 [label="*\n(operator)"];
+  n1 [label="u-\n(unary)"];
+  n2 [label="+\n(operator)"];
+  n3 [label="a\n(identifier)"];
+  n2 -> n3;
+  n4 [label="b\n(identifier)"];
+  n2 -> n4;
+  n1 -> n2;
+  n0 -> n1;
+  n5 [label="5\n(number)"];
+  n0 -> n5;
+}

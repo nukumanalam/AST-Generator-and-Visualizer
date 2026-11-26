@@ -1,0 +1,13 @@
+digraph AST {
+  node [shape=box, style="rounded,filled", fillcolor="#e8f0ff"];
+  edge [color="#64748b"];
+  n0 [label="/\n(operator)"];
+  n1 [label="+\n(operator)"];
+  n2 [label="x\n(identifier)"];
+  n1 -> n2;
+  n3 [label="10\n(number)"];
+  n1 -> n3;
+  n0 -> n1;
+  n4 [label="y\n(identifier)"];
+  n0 -> n4;
+}
